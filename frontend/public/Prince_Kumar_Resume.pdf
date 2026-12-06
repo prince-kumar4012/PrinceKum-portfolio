@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2498 >>
+stream
+BT
+/F1 10 Tf
+40 760 Td
+14 TL
+(Prince Kumar) Tj T*
+(+918340424012 | pk8645595@gmail.com | linkedin.com/in/princekumar4012/ | github.com/prince-kumar4012/) Tj T*
+( ) Tj T*
+(SUMMARY) Tj T*
+(Results-driven Full Stack Web Developer with 1+ year of hands-on industry experience developing and) Tj T*
+(deploying production-ready MERN stack applications. Proficient in React.js, Node.js, Express.js,) Tj T*
+(MongoDB, RESTful APIs, JWT authentication, RBAC, Redis caching, payment integrations, and deployments.) Tj T*
+( ) Tj T*
+(TECHNICAL SKILLS) Tj T*
+(Languages: JavaScript \(ES6+\), HTML5, CSS3, Java \(Basic\)) Tj T*
+(Frontend: React.js, Next.js, Tailwind CSS, Context API, Redux, Lazy Loading, Code Splitting) Tj T*
+(Backend & Databases: Node.js, Express.js, MongoDB \(Mongoose\), PostgreSQL, Redis Caching) Tj T*
+(Security & Auth: JWT Authentication, Role-Based Access Control \(RBAC\), API Rate Limiting) Tj T*
+(APIs & Integrations: RESTful APIs, Razorpay, Stripe, Nodemailer, WebSockets \(Socket.io\)) Tj T*
+(Developer Tools: Git, GitHub, VS Code, Postman, Vercel, API Testing, Production Deployment) Tj T*
+( ) Tj T*
+(EXPERIENCE) Tj T*
+(Superwebs360 | Full Stack Web Developer | Aug. 2025 - Present | Delhi, India) Tj T*
+(- Developing and maintaining production-level MERN stack web applications.) Tj T*
+(- Building robust RESTful APIs, optimizing DB queries, error handling, validation, and logging.) Tj T*
+(- Building responsive UIs with React.js and Tailwind CSS using code splitting & lazy loading.) Tj T*
+(Omnexia Technology | Full Stack Web Developer Intern | April 2025 - July 2025 | Bangalore, India) Tj T*
+(- Implemented JWT authentication and RBAC across client and admin modules.) Tj T*
+(- Integrated Razorpay & Stripe payment gateways and Nodemailer transactional emails.) Tj T*
+(- Applied Redis in-memory caching to improve backend response performance by 30%.) Tj T*
+( ) Tj T*
+(PROJECTS) Tj T*
+(AmbikaWeds - Enterprise Wedding & Event Services Marketplace \(MERN, Redux, Redis, Socket.io\)) Tj T*
+(Avorix Realty - Full Stack Real Estate Platform \(React, Node, Express, MongoDB, Tailwind CSS\)) Tj T*
+(Forever - Full Stack E-Commerce Platform \(React, Node, Express, MongoDB, Stripe, Razorpay\)) Tj T*
+( ) Tj T*
+(EDUCATION & ACHIEVEMENTS) Tj T*
+(B.Tech in Computer Science - Rajiv Gandhi Proudyogiki Vishwavidyalaya \(Aug. 2021 - June 2025\)) Tj T*
+(Solved 100+ LeetCode problems; completed 250+ coding challenges across multiple platforms.) Tj T*
+(Languages: English, Hindi) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002791 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2861
+%%EOF
